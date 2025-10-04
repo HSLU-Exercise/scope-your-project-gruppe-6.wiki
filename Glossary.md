@@ -48,4 +48,4 @@ Sie dient als Nachschlagewerk für alle Teammitglieder.
 
 ---
 
-<sub>📅 *Diese Seite wurde zuletzt aktualisiert am 04.10.2025. Alle Definitionen dienen zu Demonstrationszwecken im Rahmen des HSLU Moduls «Scope Your Project».*</sub>
+<sub></sub>
