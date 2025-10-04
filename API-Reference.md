@@ -148,7 +148,8 @@ flowchart LR
   class C client;
   class A backend;
   class D db;
-<br>
+
+
 🧩 Diese Visualisierung zeigt den typischen Ablauf einer Authentifizierungssequenz im Projektkontext.
 
 <sub>🧠 Diese API-Referenz dient zu Demonstrationszwecken im Rahmen des Moduls «Scope Your Project» (HSLU).
