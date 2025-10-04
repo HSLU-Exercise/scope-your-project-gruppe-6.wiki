@@ -121,9 +121,8 @@ curl -s https://api.scope-your-project-gruppe-6.local/user \
 
 Das folgende Diagramm zeigt den typischen Ablauf einer API-Interaktion — von der Authentifizierung bis zum Datenaustausch.  
 Farben entsprechen den Systemkomponenten des Projekts (*Frontend/UI, Backend/API, Datenbank*).
-
-```mermaid
 <br>
+```mermaid
 sequenceDiagram
     autonumber
     participant C as 🧠 Client
