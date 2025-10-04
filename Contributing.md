@@ -51,6 +51,3 @@ git commit -m "feat: add user login endpoint"
 
 ---
 
-<sub>🧩 Diese Seite wurde zuletzt aktualisiert am 04.10.2025.  
-Sie dient als Leitfaden für Beiträge im HSLU Modul «Scope Your Project».</sub>
-
