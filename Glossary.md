@@ -48,4 +48,3 @@ Sie dient als Nachschlagewerk für alle Teammitglieder.
 
 ---
 
-<sub></sub>
