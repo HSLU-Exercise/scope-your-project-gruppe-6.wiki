@@ -33,7 +33,7 @@ Sie dient als Nachschlagewerk für alle Teammitglieder.
 
 ---
 
-## 🧩 Zusätzliche Begriffe (optional)
+## 🧩 Zusätzliche Begriffe 
 
 ### 🧱 Frontend / Backend
 - **Definition:** *Frontend* bezeichnet die Benutzeroberfläche, mit der Nutzer interagieren. *Backend* kümmert sich um die serverseitige Logik, Datenverarbeitung und API-Kommunikation.  
