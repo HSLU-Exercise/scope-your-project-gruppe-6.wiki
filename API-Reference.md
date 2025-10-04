@@ -119,38 +119,36 @@ curl -s https://api.scope-your-project-gruppe-6.local/user \
 
 ## 🔁 API-Fluss (Übersicht)
 
-Das folgende Diagramm zeigt den typischen Ablauf einer API-Interaktion — von der Authentifizierung bis zum Datenaustausch.  
+Das folgende Diagramm zeigt den Ablauf einer API-Interaktion — von der Authentifizierung bis zum Datenaustausch.  
 Farben entsprechen den Systemkomponenten des Projekts (*Frontend/UI, Backend/API, Datenbank*).
 
 <br>
 
 ```mermaid
-sequenceDiagram
-    autonumber
-    participant C as 🧠 Client
-    participant A as 🟩 Backend / API
-    participant D as 🟧 Datenbank
+flowchart LR
+  %% --- Knoten ---
+  C[🧠 Client]
+  A[🟩 Backend / API]
+  D[(🟧 Datenbank)]
 
-    Note over C,A: 🔐 Authentifizierung
-    C->>A: POST /login (Credentials)
-    A->>D: Benutzer prüfen
-    D-->>A: Auth OK
-    A-->>C: Token zurück
+  %% --- Fluss ---
+  C -- "POST /login (Credentials)" --> A
+  A -- "Benutzer prüfen" --> D
+  D -- "Auth OK" --> A
+  A -- "Token zurück" --> C
+  C -- "GET /user (mit Token)" --> A
+  A -- "Benutzerdaten abfragen" --> D
+  D -- "Daten liefern" --> A
+  A -- "JSON Response" --> C
 
-    Note over C,A: 📦 Datenanforderung
-    C->>A: GET /user (mit Token)
-    A->>D: Benutzerdaten abfragen
-    D-->>A: Daten liefern
-    A-->>C: JSON Response
+  %% --- Farben (GitHub-kompatibel) ---
+  classDef client fill:#60a5fa,stroke:#1e3a8a,color:#ffffff,stroke-width:2px;
+  classDef backend fill:#10b981,stroke:#065f46,color:#ffffff,stroke-width:2px;
+  classDef db fill:#f59e0b,stroke:#7c2d12,color:#ffffff,stroke-width:2px;
 
-    %% Farben (GitHub-kompatibel) – NUR diese drei Zeilen + Klassen-Zuweisungen!
-    classDef client fill:#60a5fa,stroke:#1e3a8a,color:#ffffff;
-    classDef backend fill:#10b981,stroke:#065f46,color:#ffffff;
-    classDef db fill:#f59e0b,stroke:#7c2d12,color:#ffffff;
-
-    class C client;
-    class A backend;
-    class D db;
+  class C client;
+  class A backend;
+  class D db;
 <br>
 🧩 Diese Visualisierung zeigt den typischen Ablauf einer Authentifizierungssequenz im Projektkontext.
 
