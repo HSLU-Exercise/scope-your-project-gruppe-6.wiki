@@ -38,9 +38,11 @@ flowchart TD
     classDef db fill:#F59E0B,stroke:#7C2D12,stroke-width:2px;
     classDef external fill:#EF4444,stroke:#7F1D1D,stroke-width:2px;
 
-    A[💻 Frontend / UI]:::frontend
-    B[⚙️ Backend / API]:::backend
-    C[(🗄️ Datenbank)]:::db
-    D[🌐 Externe Services]:::external
+    A[Frontend / UI]:::frontend
+    B[API / Backend]:::backend
+    C[(Datenbank)]:::db
+    D[Externe Services]:::external
 
-    A -
+    A -->|HTTP / REST| B
+    B -->|SQL / ORM| C
+    B -->|API Calls| D
