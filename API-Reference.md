@@ -116,7 +116,6 @@ curl -s https://api.scope-your-project-gruppe-6.local/user \
 | 500  | Internal Server Error | Unerwarteter Serverfehler           |
 
 ---
-
 ## 🔁 API-Fluss (Übersicht)
 
 Das folgende Diagramm zeigt den Ablauf einer API-Interaktion — von der Authentifizierung bis zum Datenaustausch.  
