@@ -1,4 +1,4 @@
-# Getting Started
+# 🚀Getting Started
 
 **Zweck:** Onboarding in das Projekt *scope-your-project-gruppe-6*.
 
