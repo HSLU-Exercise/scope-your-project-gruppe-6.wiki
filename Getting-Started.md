@@ -12,7 +12,3 @@
 git clone https://github.com/HSLU-Exercise/scope-your-project-gruppe-6.git
 cd scope-your-project-gruppe-6
 # make setup  # alternativ: pip install -r requirements.txt / npm i
-
-```markdown
-### Navigation
-[Home](./Home) · [Getting Started](./Getting-Started) · [Architecture](./Architecture) · [API Reference](./API-Reference) · [Troubleshooting](./Troubleshooting) · [Glossary](./Glossary) · [Contributing](./Contributing)
