@@ -1,4 +1,4 @@
-# Troubleshooting
+# 🛠Troubleshooting
 **Zweck:** Diese Seite hilft bei der Behebung häufiger Probleme im Projekt *scope-your-project-gruppe-6*.  
 Sie enthält bekannte Fehler, deren Ursachen und mögliche Lösungen — insbesondere beim Setup, Deployment und der API-Nutzung.
 ---
