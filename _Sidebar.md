@@ -1,12 +1,25 @@
-# Inhalte
+<p align="center">
 
-- [[Home]]
-- Onboarding
+**📚 Wiki**
+
+</p>
+
+---
+
+- 🏠 **[[Home]]**
+
+- 🚀 **Onboarding**
   - [[Getting Started]]
   - [[Glossary]]
-- Technik
+
+- 🧱 **Technik**
   - [[Architecture]]
   - [[API Reference]]
-- Support
+
+- 🛟 **Support**
   - [[Troubleshooting]]
   - [[Contributing]]
+
+---
+
+<sub>🔎 Tipp: Nutze die Suche oben, um Seiten schnell zu finden.</sub>
