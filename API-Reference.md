@@ -119,8 +119,6 @@ curl -s https://api.scope-your-project-gruppe-6.local/user \
 
 ## 🔁 API-Fluss (Übersicht)
 
-## 🧩 API-Fluss (Übersicht)
-
 Das folgende Diagramm zeigt den typischen Ablauf einer API-Interaktion — von der Authentifizierung bis zum Datenaustausch.  
 Farben entsprechen den Systemkomponenten des Projekts (*Frontend/UI, Backend/API, Datenbank*).
 
@@ -142,8 +140,7 @@ sequenceDiagram
     A->>D: Benutzerdaten abfragen
     D-->>A: Daten liefern
     A-->>C: JSON Response
-
+```
 
 <sub>🧠 *Diese API-Referenz dient zu Demonstrationszwecken im Rahmen des Moduls «Scope Your Project» (HSLU).  
 Alle gezeigten Domains, Daten und Tokens sind fiktiv und nur für Tests/Dokumentation gedacht.*</sub>
-
