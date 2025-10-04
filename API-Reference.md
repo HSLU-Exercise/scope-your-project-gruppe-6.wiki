@@ -123,6 +123,7 @@ Das folgende Diagramm zeigt den typischen Ablauf einer API-Interaktion — von d
 Farben entsprechen den Systemkomponenten des Projekts (*Frontend/UI, Backend/API, Datenbank*).
 
 ```mermaid
+<br>
 sequenceDiagram
     autonumber
     participant C as 🧠 Client
