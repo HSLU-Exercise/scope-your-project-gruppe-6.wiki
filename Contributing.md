@@ -1,4 +1,4 @@
-# Contributing
+# 🤝Contributing
 
 **Zweck:** Diese Seite beschreibt, wie Teammitglieder zum Projekt *scope-your-project-gruppe-6* beitragen können.  
 Sie definiert Regeln für Branches, Commits, Pull Requests und Code-Reviews.
