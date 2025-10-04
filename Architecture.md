@@ -1,9 +1,3 @@
-
----
-
-## ⚙️ **📄 Architecture (finale Version)**
-
-```markdown
 # Architecture
 
 **Zweck:** Übersicht über die Architektur und Konfiguration des Projekts *scope-your-project-gruppe-6*.  
@@ -49,6 +43,4 @@ flowchart TD
     C[(🗄️ Datenbank)]:::db
     D[🌐 Externe Services]:::external
 
-    A -->|HTTP / REST| B
-    B -->|SQL / ORM| C
-    B -->|API Calls| D
+    A -
