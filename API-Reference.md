@@ -143,10 +143,10 @@ sequenceDiagram
     D-->>A: Daten liefern
     A-->>C: JSON Response
 
-    %% Farben (GitHub-kompatibel)
-    classDef client fill:#60a5fa,stroke:#1e3a8a,color:#ffffff;      %% Frontend/UI (blau)
-    classDef backend fill:#10b981,stroke:#065f46,color:#ffffff;     %% Backend/API (grün)
-    classDef db fill:#f59e0b,stroke:#7c2d12,color:#ffffff;          %% Datenbank (orange)
+    %% Farben (GitHub-kompatibel) – NUR diese drei Zeilen + Klassen-Zuweisungen!
+    classDef client fill:#60a5fa,stroke:#1e3a8a,color:#ffffff;
+    classDef backend fill:#10b981,stroke:#065f46,color:#ffffff;
+    classDef db fill:#f59e0b,stroke:#7c2d12,color:#ffffff;
 
     class C client;
     class A backend;
