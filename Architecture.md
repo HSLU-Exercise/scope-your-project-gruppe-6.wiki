@@ -18,7 +18,6 @@ Diese Seite beschreibt die Systemkomponenten, deren Zusammenspiel und wie die Um
   > Hinterlege diese Variablen lokal in einer `.env` Datei oder im GitHub-Repository unter *Settings → Secrets*.  
 
 ## Beispiel Architekturdiagramm
-*(Optional: Hier könnte ein Bild eingefügt werden)*  
 
 ```mermaid
 graph TD
