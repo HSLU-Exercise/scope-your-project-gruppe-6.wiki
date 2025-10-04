@@ -1,4 +1,4 @@
-# API Reference
+# 🔌API Reference
 
 > 📘 **Hinweis:** Diese Seite dokumentiert die verfügbaren API-Endpunkte des Projekts *scope-your-project-gruppe-6*.  
 > Sie beschreibt Routen, Parameter, Rückgaben und Beispielanfragen.
