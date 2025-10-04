@@ -23,22 +23,21 @@ Das folgende Diagramm zeigt die grundlegende **Systemarchitektur** unseres Proje
 Es veranschaulicht, wie die Hauptkomponenten – **Frontend/UI**, **API/Backend**, **Datenbank** und **externe Services** – miteinander interagieren.
 
 ```mermaid
-%%{init: {"theme":"dark"}}%%
+%%{init: {"theme": "dark"}}%%
 flowchart LR
-    %% ------- Styles (Dark-Mode optimiert) -------
+    %% Styles (Dark-Mode optimiert)
     classDef frontend fill:#3B82F6,stroke:#1E3A8A,stroke-width:2px,color:#ffffff,font-weight:bold;
     classDef backend  fill:#10B981,stroke:#065F46,stroke-width:2px,color:#ffffff,font-weight:bold;
-    classDef db       fill:#F59E0B,stroke:#7C2D12,stroke-width:2px,color:#111827,font-weight:bold;  %% dunkle Schrift für bessere Lesbarkeit auf Orange
+    classDef db       fill:#F59E0B,stroke:#7C2D12,stroke-width:2px,color:#111827,font-weight:bold;
     classDef external fill:#EF4444,stroke:#7F1D1D,stroke-width:2px,color:#ffffff,font-weight:bold;
 
-    %% ------- Nodes -------
+    %% Nodes
     A[💻 Frontend / UI]:::frontend
     B[⚙️ API / Backend]:::backend
     C[(🗄️ Datenbank)]:::db
     D[🌐 Externe Services]:::external
 
-    %% ------- Connections -------
+    %% Connections
     A -->|HTTP / REST| B
     B -->|SQL / ORM| C
     B -->|API Calls| D
-
