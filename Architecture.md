@@ -1,4 +1,4 @@
-# Architecture
+# 🧱Architecture
 
 **Zweck:** Übersicht über die Architektur und Konfiguration des Projekts *scope-your-project-gruppe-6*.  
 Diese Seite beschreibt die Systemkomponenten, deren Zusammenspiel und wie die Umgebung eingerichtet wird.
