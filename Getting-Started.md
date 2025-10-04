@@ -23,3 +23,4 @@ cd scope-your-project-gruppe-6
 make setup               # oder:
 pip install -r requirements.txt   # für Python-Projekte
 npm install                        # für Node.js-Projekte
+
