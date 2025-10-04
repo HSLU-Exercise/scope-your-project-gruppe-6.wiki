@@ -121,9 +121,10 @@ curl -s https://api.scope-your-project-gruppe-6.local/user \
 
 Das folgende Diagramm zeigt den typischen Ablauf einer API-Interaktion — von der Authentifizierung bis zum Datenaustausch.  
 Farben entsprechen den Systemkomponenten des Projekts (*Frontend/UI, Backend/API, Datenbank*).
+
 <br>
+
 ```mermaid
-%%{init: {'themeVariables': { 'primaryColor': '#10B981', 'edgeLabelBackground':'#1f2937', 'tertiaryColor': '#374151'}}}%%
 sequenceDiagram
     autonumber
     participant C as 🧠 Client
@@ -141,10 +142,17 @@ sequenceDiagram
     A->>D: Benutzerdaten abfragen
     D-->>A: Daten liefern
     A-->>C: JSON Response
-```
-<br>
 
+    %% Farben (GitHub-kompatibel)
+    classDef client fill:#60a5fa,stroke:#1e3a8a,color:#ffffff;      %% Frontend/UI (blau)
+    classDef backend fill:#10b981,stroke:#065f46,color:#ffffff;     %% Backend/API (grün)
+    classDef db fill:#f59e0b,stroke:#7c2d12,color:#ffffff;          %% Datenbank (orange)
+
+    class C client;
+    class A backend;
+    class D db;
+<br>
 🧩 Diese Visualisierung zeigt den typischen Ablauf einer Authentifizierungssequenz im Projektkontext.
 
-<sub>🧠 *Diese API-Referenz dient zu Demonstrationszwecken im Rahmen des Moduls «Scope Your Project» (HSLU).  
-Alle gezeigten Domains, Daten und Tokens sind fiktiv und nur für Tests/Dokumentation gedacht.*</sub>
+<sub>🧠 Diese API-Referenz dient zu Demonstrationszwecken im Rahmen des Moduls «Scope Your Project» (HSLU).
+Alle gezeigten Domains, Daten und Tokens sind fiktiv und nur für Tests/Dokumentation gedacht.</sub>
