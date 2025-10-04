@@ -143,7 +143,6 @@ sequenceDiagram
     D-->>A: Daten liefern
     A-->>C: JSON Response
 
----
 
 <sub>🧠 *Diese API-Referenz dient zu Demonstrationszwecken im Rahmen des Moduls «Scope Your Project» (HSLU).  
 Alle gezeigten Domains, Daten und Tokens sind fiktiv und nur für Tests/Dokumentation gedacht.*</sub>
