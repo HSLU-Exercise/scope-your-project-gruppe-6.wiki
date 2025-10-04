@@ -67,9 +67,9 @@ Gibt Basisinformationen über den aktuell authentifizierten Benutzer zurück.
 
 - **Beschreibung:** Nur mit gültigem Token abrufbar.
 - **Header:**  
-  ```
-  Authorization: Bearer <token>
-  ```
+```
+Authorization: Bearer <token>
+```
 - **Beispiel (cURL):**
 ```bash
 curl -s https://api.scope-your-project-gruppe-6.local/user \
@@ -89,10 +89,10 @@ curl -s https://api.scope-your-project-gruppe-6.local/user \
 ## 🧩 Hinweise zur Nutzung
 
 - Alle Endpunkte verwenden **JSON** (`application/json`).
-- Authentifizierte Routen benötigen:  
-  ```
-  Authorization: Bearer <token>
-  ```
+- Authentifizierte Routen benötigen:
+```
+Authorization: Bearer <token>
+```
 - Fehler werden als JSON zurückgegeben, z. B.:
 ```json
 {
@@ -116,6 +116,7 @@ curl -s https://api.scope-your-project-gruppe-6.local/user \
 | 500  | Internal Server Error | Unerwarteter Serverfehler           |
 
 ---
+
 ## 🔁 API-Fluss (Übersicht)
 
 Das folgende Diagramm zeigt den Ablauf einer API-Interaktion — von der Authentifizierung bis zum Datenaustausch.  
@@ -148,9 +149,13 @@ flowchart LR
   class C client;
   class A backend;
   class D db;
+```
 
+<br>
 
-🧩 Diese Visualisierung zeigt den typischen Ablauf einer Authentifizierungssequenz im Projektkontext.
+🧩 *Diese Visualisierung zeigt den typischen Ablauf einer Authentifizierungssequenz im Projektkontext.*
 
-<sub>🧠 Diese API-Referenz dient zu Demonstrationszwecken im Rahmen des Moduls «Scope Your Project» (HSLU).
-Alle gezeigten Domains, Daten und Tokens sind fiktiv und nur für Tests/Dokumentation gedacht.</sub>
+---
+
+<sub>🧠 *Diese API-Referenz dient zu Demonstrationszwecken im Rahmen des Moduls «Scope Your Project» (HSLU).  
+Alle gezeigten Domains, Daten und Tokens sind fiktiv und nur für Tests/Dokumentation gedacht.*</sub>
