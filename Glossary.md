@@ -1,4 +1,4 @@
-# Glossary
+# 📚Glossary
 
 **Zweck:** Diese Seite definiert wichtige Begriffe und Abkürzungen, die im Projekt *scope-your-project-gruppe-6* verwendet werden.  
 Sie dient als Nachschlagewerk für alle Teammitglieder.
