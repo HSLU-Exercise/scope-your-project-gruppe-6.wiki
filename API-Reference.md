@@ -142,6 +142,7 @@ sequenceDiagram
     A->>D: Benutzerdaten abfragen
     D-->>A: Daten liefern
     A-->>C: JSON Response
+
 ---
 
 <sub>🧠 *Diese API-Referenz dient zu Demonstrationszwecken im Rahmen des Moduls «Scope Your Project» (HSLU).  
