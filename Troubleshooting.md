@@ -51,4 +51,4 @@ Falls ein Fehler weiterhin besteht:
 3. Überprüfe, ob der richtige Port in der Konfiguration gesetzt ist.
 4. Falls nichts hilft: Server neustarten oder Projekt neu klonen.
 ---
-<sub>🧠 *Diese Seite wurde zuletzt überarbeitet am 04.10.2025. Alle Beispiele dienen nur zu Demonstrationszwecken (HSLU Modul «Scope Your Project»).* </sub>
+<sub></sub>
