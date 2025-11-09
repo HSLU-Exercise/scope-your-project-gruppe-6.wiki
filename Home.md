@@ -1,6 +1,6 @@
 # scope-your-project-gruppe-6 – Wiki (Übersicht)
 
-Willkommen im Wiki. Hier findest du die **Dokumentation** zu Architektur, Prozessen, API und Betrieb der Gruppenarbeit.
+Willkommen im Wiki. Hier findest du die **Dokumentation** zu Architektur, Prozessen, API und Betrieb der Gruppenarbeit. TEST
 
 ---
 
