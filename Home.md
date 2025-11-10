@@ -12,6 +12,7 @@ Willkommen im Wiki. Hier findest du die **Dokumentation** zu Architektur, Prozes
 - [Troubleshooting](./Troubleshooting)
 - [Glossary](./Glossary)
 - [Contributing](./Contributing)
+- [Team](./Team)
 
 > Nutze die **Suche** im Wiki (oben), um Seiten schnell zu finden.
 
